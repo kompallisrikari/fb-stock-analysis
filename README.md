@@ -19,3 +19,15 @@ jupyter notebook fb_stock_analysis.ipynb
 ```
 
 Then choose Run All. Figures are saved in `figures/` and result tables as `results_*.csv`.
+
+To run it without installing anything, [open the notebook in Google Colab](https://colab.research.google.com/github/kompallisrikari/fb-stock-analysis/blob/main/fb_stock_analysis.ipynb) and choose Runtime, then Run all. The notebook reads the data from this repository when there is no local copy.
+
+## What is in the notebook
+
+1. Setup and data loading
+2. Data quality checks
+3. Pre-processing and feature engineering
+4. Exploratory data analysis, with stationarity and dependence checks
+5. Assumption checks and hypothesis tests
+6. Robustness: other thresholds, Newey-West errors, two halves of the sample, smallest detectable difference
+7. Conclusion
